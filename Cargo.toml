@@ -1,0 +1,22 @@
+[package]
+name = "wave-check"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "Apache-2.0"
+description = "Independent checker for the proofs Wave returns: exact LP/MILP optimality certificates and LIDRUP refutation proofs."
+repository = "https://github.com/orbitaldrift/wave-check"
+readme = "README.md"
+keywords = ["proof", "certificate", "linear-programming", "sat", "verification"]
+categories = ["command-line-utilities", "mathematics"]
+publish = false
+
+[dependencies]
+dashu-int = { version = "=0.6.2", default-features = false, features = ["std"] }
+dashu-ratio = { version = "=0.6.1", default-features = false, features = ["std"] }
+serde_json = { version = "=1.0.157", default-features = false, features = ["std"] }
+thiserror = { version = "=2.0.21", default-features = false, features = ["std"] }
+
+[lints.clippy]
+cognitive_complexity = "deny"
+unwrap_used = "deny"
