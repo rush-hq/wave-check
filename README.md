@@ -7,7 +7,7 @@ It is small enough to read in an afternoon: about 1,100 lines of Rust and four d
 ## Install
 
 ```sh
-cargo install --locked --git https://github.com/orbitaldrift/wave-check
+cargo install --locked --git https://github.com/rush-hq/wave-check
 ```
 
 ## Use
